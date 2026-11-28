@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Never put off till tomorrow what you can do today.
+> If you think you can, you can. And if you think you can't, you're right.
 
-— Thomas Jefferson
+— Henry Ford
