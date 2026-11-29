@@ -1,5 +1,5 @@
 # Daily Quote
 
-> If you think you can, you can. And if you think you can't, you're right.
+> You need chaos in your soul to give birth to a dancing star.
 
-— Henry Ford
+— Friedrich Nietzsche
