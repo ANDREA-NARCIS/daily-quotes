@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Swim upstream. Go the other way. Ignore the conventional wisdom.
+> You can do it if you believe you can!
 
-— Sam Walton
+— Napoleon Hill
