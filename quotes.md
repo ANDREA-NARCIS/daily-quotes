@@ -1,5 +1,5 @@
 # Daily Quote
 
-> You can do it if you believe you can!
+> If we open a quarrel between past and present, we shall find that we have lost the future.
 
-— Napoleon Hill
+— Winston Churchill
