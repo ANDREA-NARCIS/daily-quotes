@@ -1,5 +1,5 @@
 # Daily Quote
 
-> If we open a quarrel between past and present, we shall find that we have lost the future.
+> The virtue of justice consists in moderation, as regulated by wisdom.
 
-— Winston Churchill
+— Aristotle
