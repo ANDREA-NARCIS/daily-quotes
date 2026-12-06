@@ -1,5 +1,5 @@
 # Daily Quote
 
-> The virtue of justice consists in moderation, as regulated by wisdom.
+> Wise men talk because they have something to say; fools, because they have to say something.
 
-— Aristotle
+— Plato
