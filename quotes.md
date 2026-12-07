@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Wise men talk because they have something to say; fools, because they have to say something.
+> Let me tell you the secret that has led me to my goal: my strength lies solely in my tenacity.
 
-— Plato
+— Louis Pasteur
