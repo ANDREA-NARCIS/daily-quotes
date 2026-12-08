@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Let me tell you the secret that has led me to my goal: my strength lies solely in my tenacity.
+> Do I speak at the right time, or not? Do I speak of facts, or not? Do I speak gently or harshly? Do I speak profitable words or not? Do I speak with a kindly heart, or inwardly malicious?
 
-— Louis Pasteur
+— The Buddha
