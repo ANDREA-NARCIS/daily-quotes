@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Positive thinking will let you do everything better than negative thinking will.
+> Success is getting what you want. Happiness is wanting what you get.
 
-— Zig Ziglar
+— Dale Carnegie
