@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Success is getting what you want. Happiness is wanting what you get.
+> Work while you have the light. You are responsible for the talent that has been entrusted to you.
 
-— Dale Carnegie
+— Henri-Frédéric Amiel
