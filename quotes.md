@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Work while you have the light. You are responsible for the talent that has been entrusted to you.
+> I think that we have a great opportunity to impart our wisdom and our knowledge and our experience to this younger generation. It may be different times, but experience transcends time, and wisdom transcends time.
 
-— Henri-Frédéric Amiel
+— Victoria Osteen
