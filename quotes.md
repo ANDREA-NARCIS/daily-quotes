@@ -1,5 +1,5 @@
 # Daily Quote
 
-> I think that we have a great opportunity to impart our wisdom and our knowledge and our experience to this younger generation. It may be different times, but experience transcends time, and wisdom transcends time.
+> A fine quotation is a diamond on the finger of a man of wit, and a pebble in the hand of a fool.
 
-— Victoria Osteen
+— Joseph Roux
