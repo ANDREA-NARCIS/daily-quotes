@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Everything you can imagine is real.
+> Life's challenges are not supposed to paralyze you, they're supposed to help you discover who you are.
 
-— Pablo Picasso
+— Bernice Reagon
