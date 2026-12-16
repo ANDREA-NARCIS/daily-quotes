@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Delight in heedfulness! Guard well your thoughts!
+> Everything you can imagine is real.
 
-— The Buddha
+— Pablo Picasso
