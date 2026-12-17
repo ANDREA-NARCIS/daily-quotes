@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Life's challenges are not supposed to paralyze you, they're supposed to help you discover who you are.
+> Allow the world to live as it chooses, and allow yourself to live as you choose.
 
-— Bernice Reagon
+— Richard Bach
