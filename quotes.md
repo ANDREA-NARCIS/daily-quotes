@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Allow the world to live as it chooses, and allow yourself to live as you choose.
+> I destroy my enemies when I make them my friends.
 
-— Richard Bach
+— Abraham Lincoln
