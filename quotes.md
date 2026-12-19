@@ -1,5 +1,5 @@
 # Daily Quote
 
-> I destroy my enemies when I make them my friends.
+> The least movement is of importance to all nature. The entire ocean is affected by a pebble.
 
-— Abraham Lincoln
+— Blaise Pascal
