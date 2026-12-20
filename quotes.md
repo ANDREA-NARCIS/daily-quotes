@@ -1,5 +1,5 @@
 # Daily Quote
 
-> The least movement is of importance to all nature. The entire ocean is affected by a pebble.
+> What wisdom can you find that is greater than kindness?
 
-— Blaise Pascal
+— Jean-Jacques Rousseau
