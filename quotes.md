@@ -1,5 +1,5 @@
 # Daily Quote
 
-> What wisdom can you find that is greater than kindness?
+> You were not born a winner, and you were not born a loser. You are what you make yourself be.
 
-— Jean-Jacques Rousseau
+— Lou Holtz
