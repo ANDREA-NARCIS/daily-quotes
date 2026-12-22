@@ -1,5 +1,5 @@
 # Daily Quote
 
-> You were not born a winner, and you were not born a loser. You are what you make yourself be.
+> It is more shameful to distrust our friends than to be deceived by them.
 
-— Lou Holtz
+— Confucius
