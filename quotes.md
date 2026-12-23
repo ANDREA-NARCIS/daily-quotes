@@ -1,5 +1,5 @@
 # Daily Quote
 
-> It is more shameful to distrust our friends than to be deceived by them.
+> Our strength grows out of our weaknesses.
 
-— Confucius
+— Ralph Waldo Emerson
