@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Our strength grows out of our weaknesses.
+> Friends are the siblings God never gave us.
 
-— Ralph Waldo Emerson
+— Mencius
