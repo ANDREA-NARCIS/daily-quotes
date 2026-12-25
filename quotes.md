@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Friends are the siblings God never gave us.
+> Our kindness may be the most persuasive argument for that which we believe.
 
-— Mencius
+— Gordon Hinckley
