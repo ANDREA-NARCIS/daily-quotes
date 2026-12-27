@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Marriage is the highest state of friendship. If happy, it lessens our cares by dividing them, at the same time that it doubles our pleasures by mutual participation.
+> If you focus on results, you will never change. If you focus on change, you will get results.
 
-— Samuel Richardson
+— Jack Dixon
