@@ -1,5 +1,5 @@
 # Daily Quote
 
-> If you focus on results, you will never change. If you focus on change, you will get results.
+> The real danger is not that computers will begin to think like men, but that men will begin to think like computers.
 
-— Jack Dixon
+— Sydney J. Harris
