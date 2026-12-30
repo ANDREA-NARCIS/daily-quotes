@@ -1,5 +1,5 @@
 # Daily Quote
 
-> If we are not fully ourselves, truly in the present moment, we miss everything.
+> The essence of true friendship is to make allowance for another's little lapses.
 
-— Thích Nhất Hạnh
+— Ovid
