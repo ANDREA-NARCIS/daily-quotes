@@ -1,5 +1,5 @@
 # Daily Quote
 
-> The essence of true friendship is to make allowance for another's little lapses.
+> If it is not right do not do it; if it is not true do not say it.
 
-— Ovid
+— Marcus Aurelius
