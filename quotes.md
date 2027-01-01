@@ -1,5 +1,5 @@
 # Daily Quote
 
-> If it is not right do not do it; if it is not true do not say it.
+> Friendship is a very taxing and arduous form of leisure activity.
 
-— Marcus Aurelius
+— Mortimer J. Adler
