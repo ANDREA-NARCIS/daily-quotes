@@ -1,5 +1,5 @@
 # Daily Quote
 
-> Friendship is a very taxing and arduous form of leisure activity.
+> Absence makes the heart grow fonder.
 
-— Mortimer J. Adler
+— Thomas Haynes Bayly
